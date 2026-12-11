@@ -19,8 +19,8 @@ App không có khóa API nào, nên chia sẻ file cài không làm lộ bí m�
 
 ## Cài đặt
 
-1. Deploy dashboard lên Vercel theo `docs/DEPLOY.md` (nếu chưa). Địa chỉ hiện tại: `https://mma-pc-trolyai.vercel.app` (nếu deploy chỗ khác thì dùng địa chỉ đó), ví dụ
-   `https://ten-du-an.vercel.app`.
+1. Dashboard đang chạy tại `https://mma-pc-trolyai.vercel.app` (Vercel tự deploy khi merge vào `main`).
+   Nếu deploy chỗ khác theo `docs/DEPLOY.md` thì dùng địa chỉ đó.
 2. Chạy `PCTroLyAI-Setup-<phiên bản>.exe`. File chưa ký số nên Windows SmartScreen có thể báo
    "Windows protected your PC": bấm **More info → Run anyway**.
 3. Chọn thư mục cài (mặc định cài cho riêng tài khoản hiện tại, không cần quyền Admin).
