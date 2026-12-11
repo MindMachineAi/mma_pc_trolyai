@@ -1,0 +1,45 @@
+{
+  "name": "desktop",
+  "productName": "PC Trợ Lý AI",
+  "version": "0.1.0",
+  "private": true,
+  "description": "App desktop Windows mở dashboard PC Trợ Lý AI (vỏ Electron, không chứa khóa bí mật)",
+  "author": "MindMachineAi",
+  "license": "MIT",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "ai.mindmachine.pctrolyai",
+    "productName": "PC Trợ Lý AI",
+    "executableName": "PCTroLyAI",
+    "artifactName": "PCTroLyAI-Setup-${version}.${ext}",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PC Trợ Lý AI",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

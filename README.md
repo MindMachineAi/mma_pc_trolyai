@@ -56,6 +56,7 @@ theo ngưỡng tất định, còn DeepSeek AI giải thích nguyên nhân và �
 | [docs/API.md](docs/API.md) | Đặc tả đầy đủ request/response của từng endpoint |
 | [docs/DEPLOY.md](docs/DEPLOY.md) | Neon → Vercel → GitHub Actions, checklist bảo vệ repo |
 | [docs/AGENT-INSTALL.md](docs/AGENT-INSTALL.md) | Cài, kiểm tra, gỡ agent trên laptop |
+| [docs/DESKTOP-APP.md](docs/DESKTOP-APP.md) | Cài app desktop Windows (.exe) để mở dashboard như phần mềm |
 | [SECURITY.md](SECURITY.md) | Mô hình đe doạ & cách báo lỗ hổng |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Quy trình đóng góp, lệnh kiểm thử cục bộ |
 

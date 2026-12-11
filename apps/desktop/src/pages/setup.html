@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title>PC Trợ Lý AI — Cài đặt</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>PC Trợ Lý AI</h1>
+      <p class="muted">Nhập địa chỉ dashboard đã deploy (ví dụ trên Vercel). App chỉ lưu địa chỉ này, không lưu khóa bí mật nào.</p>
+      <form id="f">
+        <label for="url">Địa chỉ dashboard</label>
+        <input id="url" type="text" placeholder="https://ten-du-an.vercel.app" autocomplete="off" spellcheck="false" required />
+        <p id="err" class="err" role="alert"></p>
+        <button type="submit">Lưu và mở</button>
+      </form>
+    </main>
+    <script src="setup.js"></script>
+  </body>
+</html>
