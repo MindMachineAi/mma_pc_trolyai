@@ -18,7 +18,7 @@ jobs:
       DATABASE_URL: "postgresql://ci:ci@localhost:5432/ci?sslmode=disable"
       DIRECT_URL: "postgresql://ci:ci@localhost:5432/ci?sslmode=disable"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: pnpm/action-setup@v4
         with:
@@ -49,7 +49,7 @@ jobs:
       PYTHONUTF8: "1"
       PYTHONIOENCODING: "utf-8"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v7
         with:
